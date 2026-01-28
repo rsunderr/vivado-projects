@@ -1,0 +1,18 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.0",
+   "Default View_TopLeft":"-261,-9",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 2 -x 320 -y 20 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 2 -x 320 -y 40 -defaultsOSRD
+preplace portBus je -pg 1 -lvl 2 -x 320 -y 60 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 1 -x 150 -y 110 -defaultsOSRD
+preplace inst pwm_0 -pg 1 -lvl 1 -x 150 -y 380 -defaultsOSRD
+preplace inst ila_0 -pg 1 -lvl 1 -x 150 -y 270 -defaultsOSRD
+levelinfo -pg 1 0 150 320
+pagesize -pg 1 -db -bbox -sgen 0 0 440 440
+"
+}
+

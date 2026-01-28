@@ -1,0 +1,27 @@
+
+*** Running vivado
+    with args -log encoder4_2.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source encoder4_2.tcl
+
+
+
+****** Vivado v2024.2.1 (64-bit)
+  **** SW Build 5266912 on Sun Dec 15 09:03:24 MST 2024
+  **** IP Build 5264866 on Sun Dec 15 16:27:47 MST 2024
+  **** SharedData Build 5264680 on Wed Dec 11 12:48:36 MST 2024
+  **** Start of session at: Wed May 14 19:44:56 2025
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source encoder4_2.tcl -notrace
+Command: read_checkpoint -auto_incremental -incremental C:/Users/ryansundermeyer/vivado_projects/final_prep_encoder/final_prep_encoder.srcs/utils_1/imports/synth_1/encoder4_2.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/ryansundermeyer/vivado_projects/final_prep_encoder/final_prep_encoder.srcs/utils_1/imports/synth_1/encoder4_2.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top encoder4_2 -part xczu3eg-sbva484-2-e
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xczu3eg'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xczu3eg'
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 10852

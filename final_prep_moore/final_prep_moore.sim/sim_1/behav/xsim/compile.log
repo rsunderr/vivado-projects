@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ryansundermeyer/vivado_projects/final_prep_moore/final_prep_moore.srcs/sources_1/new/lfsr.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module lfsr_1
+ERROR: [VRFC 10-2989] 'lsfr' is not declared [C:/Users/ryansundermeyer/vivado_projects/final_prep_moore/final_prep_moore.srcs/sources_1/new/lfsr.v:28]
+ERROR: [VRFC 10-8530] module 'lfsr_1' is ignored due to previous errors [C:/Users/ryansundermeyer/vivado_projects/final_prep_moore/final_prep_moore.srcs/sources_1/new/lfsr.v:23]

@@ -1,0 +1,56 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
+| Date         : Tue Jan 20 21:30:19 2026
+| Host         : RYANSUNDERM604D running 64-bit major release  (build 9200)
+| Command      : report_drc -file pwm_block_wrapper_drc_routed.rpt -pb pwm_block_wrapper_drc_routed.pb -rpx pwm_block_wrapper_drc_routed.rpx
+| Design       : pwm_block_wrapper
+| Device       : xc7z020clg400-1
+| Speed File   : -1
+| Design State : Fully Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max checks: <unlimited>
+             Checks found: 4
++----------+----------+-------------------+--------+
+| Rule     | Severity | Description       | Checks |
++----------+----------+-------------------+--------+
+| PDRC-153 | Warning  | Gated clock check | 4      |
++----------+----------+-------------------+--------+
+
+2. REPORT DETAILS
+-----------------
+PDRC-153#1 Warning
+Gated clock check  
+Net pwm_block_i/btn_ctrl_0/inst/buffer is a gated clock net sourced by a combinational pin pwm_block_i/btn_ctrl_0/inst/buffer_reg[9]_i_1/O, cell pwm_block_i/btn_ctrl_0/inst/buffer_reg[9]_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#2 Warning
+Gated clock check  
+Net pwm_block_i/btn_ctrl_0/inst/buffer_reg[6]/G0 is a gated clock net sourced by a combinational pin pwm_block_i/btn_ctrl_0/inst/buffer_reg[6]/L3_2/O, cell pwm_block_i/btn_ctrl_0/inst/buffer_reg[6]/L3_2 (in pwm_block_i/btn_ctrl_0/inst/buffer_reg[6] macro). This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#3 Warning
+Gated clock check  
+Net pwm_block_i/btn_ctrl_0/inst/buffer_reg[8]/G0 is a gated clock net sourced by a combinational pin pwm_block_i/btn_ctrl_0/inst/buffer_reg[8]/L3_2/O, cell pwm_block_i/btn_ctrl_0/inst/buffer_reg[8]/L3_2 (in pwm_block_i/btn_ctrl_0/inst/buffer_reg[8] macro). This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#4 Warning
+Gated clock check  
+Net pwm_block_i/btn_ctrl_0/inst/buffer_reg[9]/G0 is a gated clock net sourced by a combinational pin pwm_block_i/btn_ctrl_0/inst/buffer_reg[9]/L3_2/O, cell pwm_block_i/btn_ctrl_0/inst/buffer_reg[9]/L3_2 (in pwm_block_i/btn_ctrl_0/inst/buffer_reg[9] macro). This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+

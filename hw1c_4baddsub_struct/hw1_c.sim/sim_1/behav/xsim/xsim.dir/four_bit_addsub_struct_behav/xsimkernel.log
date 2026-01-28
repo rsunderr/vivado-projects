@@ -1,0 +1,7 @@
+Running: xsim.dir/four_bit_addsub_struct_behav/xsimk.exe -simmode gui -wdb four_bit_addsub_struct_behav.wdb -simrunnum 0 -socket 50482
+Design successfully loaded
+Design Loading Memory Usage: 34660 KB (Peak: 34660 KB)
+Design Loading CPU Usage: 3499 ms
+Simulation completed
+Simulation Memory Usage: 35576 KB (Peak: 35576 KB)
+Simulation CPU Usage: 3734 ms

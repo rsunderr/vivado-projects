@@ -1,0 +1,7 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+C:/Users/ryansundermeyer/vivado_projects/alice_half_adder/alice_half_adder.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,,,,,,,
+C:/Users/ryansundermeyer/vivado_projects/alice_half_adder/alice_half_adder.srcs/sim_1/new/testbench.v,1761065421,verilog,,,,testbench,,,../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,
+C:/Users/ryansundermeyer/vivado_projects/alice_half_adder/alice_half_adder.srcs/sources_1/new/half_adder.v,1761064621,verilog,,C:/Users/ryansundermeyer/vivado_projects/alice_half_adder/alice_half_adder.srcs/sim_1/new/testbench.v,,half_adder,,,../../../../../../../../Xilinx/2025.1/Vivado/data/rsb/busdef,,,,,

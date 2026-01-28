@@ -1,0 +1,11 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ryansundermeyer/vivado_projects/old_mt_4/old_mt_4.srcs/sources_1/new/ans.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ans
+WARNING: [VRFC 10-3594] non-net port 'X' cannot be of mode input [C:/Users/ryansundermeyer/vivado_projects/old_mt_4/old_mt_4.srcs/sources_1/new/ans.v:23]
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ryansundermeyer/vivado_projects/old_mt_4/old_mt_4.srcs/sim_1/new/tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb
+ERROR: [VRFC 10-2989] 'WL' is not declared [C:/Users/ryansundermeyer/vivado_projects/old_mt_4/old_mt_4.srcs/sim_1/new/tb.v:26]
+ERROR: [VRFC 10-1775] range must be bounded by constant expressions [C:/Users/ryansundermeyer/vivado_projects/old_mt_4/old_mt_4.srcs/sim_1/new/tb.v:26]
+ERROR: [VRFC 10-2989] 'WL' is not declared [C:/Users/ryansundermeyer/vivado_projects/old_mt_4/old_mt_4.srcs/sim_1/new/tb.v:27]
+ERROR: [VRFC 10-1775] range must be bounded by constant expressions [C:/Users/ryansundermeyer/vivado_projects/old_mt_4/old_mt_4.srcs/sim_1/new/tb.v:27]
+ERROR: [VRFC 10-2989] 'WL' is not declared [C:/Users/ryansundermeyer/vivado_projects/old_mt_4/old_mt_4.srcs/sim_1/new/tb.v:32]
+ERROR: [VRFC 10-8530] module 'tb' is ignored due to previous errors [C:/Users/ryansundermeyer/vivado_projects/old_mt_4/old_mt_4.srcs/sim_1/new/tb.v:23]

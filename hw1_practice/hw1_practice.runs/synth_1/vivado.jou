@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2.1 (64-bit)
+# SW Build 5266912 on Sun Dec 15 09:03:24 MST 2024
+# IP Build 5264866 on Sun Dec 15 16:27:47 MST 2024
+# SharedData Build 5264680 on Wed Dec 11 12:48:36 MST 2024
+# Start of session at: Tue Oct 21 09:23:45 2025
+# Process ID         : 9636
+# Current directory  : C:/Users/ryansundermeyer/vivado_projects/hw1_practice/hw1_practice.runs/synth_1
+# Command line       : vivado.exe -log full_adder_gate.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source full_adder_gate.tcl
+# Log file           : C:/Users/ryansundermeyer/vivado_projects/hw1_practice/hw1_practice.runs/synth_1/full_adder_gate.vds
+# Journal file       : C:/Users/ryansundermeyer/vivado_projects/hw1_practice/hw1_practice.runs/synth_1\vivado.jou
+# Running On         : RYANSUNDERM604D
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Apple Silicon
+# CPU Frequency      : 3072 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 4
+# Host memory        : 8583 MB
+# Swap memory        : 603 MB
+# Total Virtual      : 9187 MB
+# Available Virtual  : 5359 MB
+#-----------------------------------------------------------
+source full_adder_gate.tcl -notrace

@@ -1,0 +1,25 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.0",
+   "Default View_TopLeft":"-185,-117",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 3 -x 580 -y 60 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 3 -x 580 -y 200 -defaultsOSRD
+preplace portBus btn -pg 1 -lvl 0 -x 0 -y 180 -defaultsOSRD
+preplace portBus led -pg 1 -lvl 3 -x 580 -y 130 -defaultsOSRD
+preplace inst if_btn_0 -pg 1 -lvl 2 -x 450 -y 130 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 1 -x 170 -y 90 -defaultsOSRD
+preplace netloc processing_system7_0_FCLK_CLK0 1 1 1 320 100n
+preplace netloc btn_1 1 0 2 NJ 180 320J
+preplace netloc if_btn_0_led 1 2 1 NJ 130
+preplace netloc processing_system7_0_DDR 1 1 2 NJ 60 NJ
+preplace netloc processing_system7_0_FIXED_IO 1 1 2 320J 50 560J
+levelinfo -pg 1 0 170 450 580
+pagesize -pg 1 -db -bbox -sgen -100 0 700 220
+"
+}
+{
+   "da_ps7_cnt":"1"
+}

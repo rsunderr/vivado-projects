@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ryansundermeyer/vivado_projects/final_prep_encoder/final_prep_encoder.srcs/sources_1/new/encoder4_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module encoder4_2
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/ryansundermeyer/vivado_projects/final_prep_encoder/final_prep_encoder.srcs/sim_1/new/testbench.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module testbench

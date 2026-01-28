@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Thu Nov 27 15:53:49 2025
+# Process ID         : 11036
+# Current directory  : C:/Users/ryansundermeyer/vivado_projects/zybo_led/zybo_led.runs/btn_design_if_btn_0_0_synth_1
+# Command line       : vivado.exe -log btn_design_if_btn_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source btn_design_if_btn_0_0.tcl
+# Log file           : C:/Users/ryansundermeyer/vivado_projects/zybo_led/zybo_led.runs/btn_design_if_btn_0_0_synth_1/btn_design_if_btn_0_0.vds
+# Journal file       : C:/Users/ryansundermeyer/vivado_projects/zybo_led/zybo_led.runs/btn_design_if_btn_0_0_synth_1\vivado.jou
+# Running On         : RYANSUNDERM604D
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : Apple Silicon
+# CPU Frequency      : 3072 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 4
+# Host memory        : 8583 MB
+# Swap memory        : 603 MB
+# Total Virtual      : 9187 MB
+# Available Virtual  : 3520 MB
+#-----------------------------------------------------------
+source btn_design_if_btn_0_0.tcl -notrace

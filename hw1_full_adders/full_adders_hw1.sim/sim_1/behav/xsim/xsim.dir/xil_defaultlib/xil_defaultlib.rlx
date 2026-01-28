@@ -1,0 +1,8 @@
+0.7
+2020.2
+Dec 15 2024
+09:05:09
+C:/Users/ryansundermeyer/vivado_projects/full_adders_hw1/full_adders_hw1.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,,,,,,,
+C:/Users/ryansundermeyer/vivado_projects/full_adders_hw1/full_adders_hw1.srcs/sim_1/new/testbench.v,1740104910,verilog,,,,testbench,,,,,,,,
+C:/Users/ryansundermeyer/vivado_projects/full_adders_hw1/full_adders_hw1.srcs/sources_1/new/fullAdder_dataf.v,1740085438,verilog,,C:/Users/ryansundermeyer/vivado_projects/full_adders_hw1/full_adders_hw1.srcs/sources_1/new/fullAdder_gate2.v,,fullAdder_dataf,,,,,,,,
+C:/Users/ryansundermeyer/vivado_projects/full_adders_hw1/full_adders_hw1.srcs/sources_1/new/fullAdder_gate2.v,1740085445,verilog,,C:/Users/ryansundermeyer/vivado_projects/full_adders_hw1/full_adders_hw1.srcs/sim_1/new/testbench.v,,fullAdder_gate2,,,,,,,,
